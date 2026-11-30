@@ -276,7 +276,7 @@ export default function SupportPortal({ tickets, isAdmin, adminToken, onRefresh 
           <div>
             <h3 className="text-base sm:text-lg font-bold text-slate-800 flex items-center gap-1.5">
               <ClipboardList className="h-5 w-5 text-[#009E49]" />
-              {isAdmin ? "File de Traitement Générale (Admin)" : "Historique des Demandes Récentes"}
+              <span>{isAdmin ? "File de Traitement Générale (Admin)" : "Historique des Demandes Récentes"}</span>
             </h3>
             <p className="text-slate-500 mt-1">
               {isAdmin
